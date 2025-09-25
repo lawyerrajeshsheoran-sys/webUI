@@ -1,0 +1,8 @@
+<div class="journals">
+  <h2>Journals & Newsletters</h2>
+  <div *ngFor="let blog of blogs" class="blog-entry">
+    <h3>{{ blog.title }}</h3>
+    <small>{{ blog.date }}</small>
+    <p>{{ blog.content }}</p>
+  </div>
+</div>

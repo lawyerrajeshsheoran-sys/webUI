@@ -1,0 +1,25 @@
+<div class="home">
+  <h1>Welcome to Rejesh Consulting Firm</h1>
+  <p>Your trusted partner in legal and business consulting.</p>
+
+  <div class="icons">
+    <div class="icon-box">
+      <fa-icon [icon]="faGavel"></fa-icon>
+      <p>Litigation Services</p>
+    </div>
+    <div class="icon-box">
+      <fa-icon [icon]="faBalanceScale"></fa-icon>
+      <p>Legal Consulting</p>
+    </div>
+    <div class="icon-box">
+      <fa-icon [icon]="faUserTie"></fa-icon>
+      <p>Corporate Law</p>
+    </div>
+
+    <!-- ✅ Contact Us Tile -->
+    <div class="icon-box" [routerLink]="['/contact']" style="cursor: pointer;">
+       <fa-icon [icon]="faEnvelope"></fa-icon>
+     <p>Contact Us</p>
+    </div>
+  </div>
+</div>
